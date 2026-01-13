@@ -1,0 +1,19 @@
+body {
+  scroll-behavior: smooth;
+}
+
+#hero {
+  background: url('zila-bg.jpg') no-repeat center center/cover;
+}
+
+section h2 {
+  font-weight: 700;
+}
+
+section p, section ul {
+  font-size: 1.1rem;
+}
+
+footer {
+  font-size: 0.9rem;
+}
